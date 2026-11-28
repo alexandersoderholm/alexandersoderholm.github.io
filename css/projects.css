@@ -153,12 +153,12 @@
 
 }
 
-.project-summary-grid > .project-summary-text {
+.project-summary-grid > .intro-statement {
     grid-column: 1 / -1;
 }
 
 @media (min-width: 900px) {
-    .project-summary-grid > .project-summary-text {
+    .project-summary-grid > .intro-statement {
         grid-column: 2;
     }
 }
@@ -245,22 +245,8 @@
     opacity: 0.6;
 }
 
-.project-summary-text {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-6);
-    font-size: var(--fs-intro);
-    line-height: var(--lh-normal);
-    font-weight: var(--w-regular);
-    color: var(--color-text);
-}
-
-.project-summary-text p {
+.intro-statement p {
     margin: 0;
-}
-
-.lead-paragraph {
-    font-weight: var(--w-regular);
 }
 
 /* =========================================================
